@@ -1,0 +1,78 @@
+.mainContainer {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  margin: 0 auto 24px;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+  border-radius: 20px;
+  background: white;
+}
+
+.enteryFiled {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+
+textarea.enteryFiled {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+.btn {
+  background-color: lightgreen;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.secondaryBtn {
+  background-color: #e8f0fe;
+  color: #1a73e8;
+}
+
+.dangerBtn {
+  background-color: #ffe1e1;
+  color: #d93025;
+}
+
+.postsList {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.postCard {
+  background: white;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 6px 24px 0px;
+}
+
+.postCard h3 {
+  margin-top: 0;
+}
